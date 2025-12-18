@@ -10,6 +10,7 @@ Welcome to the **CosmoRisk** documentation! This wiki provides comprehensive gui
 | [Getting Started](Getting-Started) | First steps and basic usage |
 | [Keyboard Shortcuts](Keyboard-Shortcuts) | All hotkeys and controls |
 | [Physics Engine](Physics-Engine) | Scientific methodology explained |
+| [Torino Scale](Torino-Scale) | Impact hazard classification (0-10) |
 | [Deflection Methods](Deflection-Methods) | Kinetic Impactor, Ion Beam, Gravity Tractor |
 | [NASA API](NASA-API) | NeoWs API integration guide |
 | [FAQ](FAQ) | Frequently asked questions |
@@ -25,6 +26,9 @@ CosmoRisk is a **high-fidelity Near-Earth Object tracking and deflection simulat
 
 - Real NASA asteroid data via NeoWs API
 - N-Body gravity simulation with Velocity Verlet integrator
+- Moon/Jupiter/Mars gravitational perturbations
+- Accurate 3D Keplerian orbit visualization
+- MOID calculation with 72×72 point sampling
 - Deflection mission planning (DART-style kinetic impactor)
 - Torino Scale hazard assessment
 - Monte Carlo impact probability analysis
